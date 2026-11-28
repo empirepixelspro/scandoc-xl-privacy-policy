@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — ScanDoc XL</title>
+<meta name="description" content="Privacy Policy for ScanDoc XL: PDF &amp; Doc Scanner (com.empirepixelspro.scandoc.xl).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { theme: { extend: { fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] } } } };
+</script>
+<style>
+  body { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; }
+  .card h2 { scroll-margin-top: 1rem; }
+  table.data th, table.data td { border-bottom: 1px solid #e2e8f0; padding: .6rem .75rem; text-align: left; vertical-align: top; }
+  table.data th { background: #f8fafc; font-weight: 600; font-size: .8125rem; letter-spacing: .01em; }
+  table.data td { font-size: .875rem; }
+</style>
+</head>
+<body class="bg-slate-100 text-slate-800 antialiased">
+
+<header class="bg-white border-b border-slate-200">
+  <div class="max-w-3xl mx-auto px-5 py-10">
+    <p class="text-xs font-semibold tracking-widest uppercase text-slate-500">Viral Grab App (Empire Pixels Pro)</p>
+    <h1 class="mt-2 text-3xl sm:text-4xl font-bold text-slate-900">Privacy Policy</h1>
+    <p class="mt-3 text-slate-600">ScanDoc XL: PDF &amp; Doc Scanner — an offline document scanner for Android.</p>
+    <dl class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+      <div class="rounded-xl bg-slate-50 border border-slate-200 px-4 py-3">
+        <dt class="text-slate-500">Application ID</dt>
+        <dd class="font-medium text-slate-800">com.empirepixelspro.scandoc.xl</dd>
+      </div>
+      <div class="rounded-xl bg-slate-50 border border-slate-200 px-4 py-3">
+        <dt class="text-slate-500">Last updated</dt>
+        <dd class="font-medium text-slate-800">28 November 2026</dd>
+      </div>
+    </dl>
+  </div>
+</header>
+
+<main class="max-w-3xl mx-auto px-5 py-8 space-y-6">
+
+  <!-- 1 -->
+  <section class="card rounded-2xl bg-white border border-slate-200 shadow-sm p-6">
+    <h2 class="text-xl font-bold text-slate-900">1. Local storage: what stays on your device</h2>
+    <div class="mt-3 text-sm leading-relaxed text-slate-700 space-y-3">
+      <p>ScanDoc XL is built as an offline-first application. There is no ScanDoc XL server, no account system and no sign-in. Everything the app creates for you is written to your own device's storage:</p>
+      <ul class="list-disc pl-5 space-y-1">
+        <li>Scanned page images, cropped and filtered versions, folders and document lists are held in a local SQLite database created by the app (Room) together with local preference settings (Jetpack DataStore).</li>
+        <li>Exported PDF, ZIP, TXT and DOCX files are written by you to device storage through Android's own file and media interfaces.</li>
+        <li>Saved e-signature drawings, stamps, watermarks, OCR text extracted from your pages, and the contents of the Private Vault are stored locally only.</li>
+        <li>Deleted folders sit in the in-app Recycle Bin for 30 days and are then removed automatically; you can also delete them at once.</li>
+      </ul>
+      <p>Nothing listed above is uploaded by the application. Your scanned documents, images and extracted text never leave the device through ScanDoc XL.</p>
+      <p class="text-slate-600">Local app data is covered by the backup settings of your own Android device. ScanDoc XL does not send that data to any server of its own.</p>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section class="card rounded-2xl bg-white border border-slate-200 shadow-sm p-6">
+    <h2 class="text-xl font-bold text-slate-900">2. Information the application accesses</h2>
+    <div class="mt-3 text-sm leading-relaxed text-slate-700 space-y-3">
+      <p>The Android permissions declared by the application are the following, and each is used only for the stated purpose.</p>
+      <div class="overflow-x-auto rounded-xl border border-slate-200">
+        <table class="data w-full min-w-[36rem]">
+          <thead><tr><th>Permission</th><th>Purpose</th></tr></thead>
+          <tbody>
+            <tr><td class="font-medium">Camera</td><td>Capturing documents, receipts, identity cards, books and QR codes with the on-device camera.</td></tr>
+            <tr><td class="font-medium">Use biometric</td><td>Unlocking the application or a Private Vault folder through Android's system prompt. Biometric templates are handled by the operating system; the application never sees or stores them.</td></tr>
+            <tr><td class="font-medium">Internet</td><td>Loading advertising for the ad-supported tier, contacting Google Play Billing for purchases, and running the optional local Wi-Fi transfer page.</td></tr>
+            <tr><td class="font-medium">Access network state</td><td>Checking connectivity before an advertisement or a purchase request is made.</td></tr>
+            <tr><td class="font-medium">Access Wi-Fi state</td><td>Reading the local network address used by the optional "Send to PC" page so your own computer can reach it.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Photographs are selected through Android's photo picker and files through Android's document picker, so no broad storage permission is requested. The application does not ask for contacts, microphone, precise location, telephone details or a list of the applications installed on the device.</p>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section class="card rounded-2xl bg-white border border-slate-200 shadow-sm p-6">
+    <h2 class="text-xl font-bold text-slate-900">3. How information is used</h2>
+    <div class="mt-3 text-sm leading-relaxed text-slate-700 space-y-3">
+      <ul class="list-disc pl-5 space-y-1">
+        <li><strong>Document processing.</strong> Capturing, cropping, filtering, OCR text extraction, signing, watermarking, PDF creation and archiving all run on the device. The ML Kit models used for document detection and text recognition run locally.</li>
+        <li><strong>Transferring to your computer.</strong> When you start "Send to PC", the application runs a small web page on your own device and shows a link and a session code on your own Wi-Fi network. Files are read by your computer directly from your phone over that local network. No file is sent over the internet, and nothing is stored outside the two devices.</li>
+        <li><strong>Sharing with other applications.</strong> When you choose a share action, the file is handed to whichever application you pick through the standard Android share sheet. What happens to it afterwards is governed by that application.</li>
+        <li><strong>Purchases.</strong> Upgrade payments and entitlement checks are handled by Google Play Billing. The application receives only the result of the purchase (such as the product owned and its state), never your card details.</li>
+        <li><strong>Advertising.</strong> Advertising is delivered by the Google Mobile Ads SDK as described in section 5.</li>
+      </ul>
+      <p>ScanDoc XL does not use the information above to build a profile about you, does not sell it, and does not use it for purposes other than running the application, showing advertising and processing purchases.</p>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section class="card rounded-2xl bg-white border border-slate-200 shadow-sm p-6">
+    <h2 class="text-xl font-bold text-slate-900">4. Target audience</h2>
+    <div class="mt-3 text-sm leading-relaxed text-slate-700 space-y-3">
+      <p>ScanDoc XL is a general productivity tool for scanning and managing documents. It is intended for a general audience aged 13 and above and is not directed at children under 13. No part of the application is designed to attract children, and no child-directed advertising is requested.</p>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section class="card rounded-2xl bg-white border border-slate-200 shadow-sm p-6">
+    <h2 class="text-xl font-bold text-slate-900">5. Advertising</h2>
+    <div class="mt-3 text-sm leading-relaxed text-slate-700 space-y-3">
+      <p>The ad-supported tier shows a banner advertisement on application screens and offers a separately opted-in rewarded advertisement. The Pro tier displays no advertising. Advertisements are served by <strong>Google AdMob</strong> through the Google Mobile Ads SDK, which is the only advertising service used in the application.</p>
+      <p>To display and measure advertising, the Google Mobile Ads SDK may process:</p>
+      <ul class="list-disc pl-5 space-y-1">
+        <li>device identifiers, including the Android advertising identifier,</li>
+        <li>your interactions with advertisements (views and clicks),</li>
+        <li>approximate location derived from your network address, which is only approximate and is used for advertising,</li>
+        <li>diagnostics such as crash logs and performance information.</li>
+      </ul>
+      <p>This processing is carried out by Google as described in Google's own privacy policy at <a class="text-blue-600 underline" href="https://policies.google.com/privacy" rel="noopener">https://policies.google.com/privacy</a>. You can reset or opt out of the Android advertising identifier in your device settings under Google → Ads.</p>
+      <p>No other advertising network is included in the application.</p>
+    </div>
+  </section>
+
+  <!-- 6 -->
+  <section class="card rounded-2xl bg-white border border-slate-200 shadow-sm p-6">
+    <h2 class="text-xl font-bold text-slate-900">6. Third-party SDKs and data types</h2>
+    <div class="mt-3 text-sm leading-relaxed text-slate-700 space-y-4">
+
+      <h3 class="font-semibold text-slate-900">6.1 Third-party software included</h3>
+      <p>The application includes the following components. Only the first two communicate with Google services and therefore involve data leaving the device; the remainder operate entirely on the device.</p>
+      <div class="overflow-x-auto rounded-xl border border-slate-200">
+        <table class="data w-full min-w-[36rem]">
+          <thead><tr><th>Component</th><th>Role</th><th>Data involved</th></tr></thead>
+          <tbody>
+            <tr><td class="font-medium">Google Mobile Ads SDK (AdMob)</td><td>Displaying banner and opted-in rewarded advertisements.</td><td>Device identifiers, advertisement interactions, approximate location, diagnostics — sent to Google.</td></tr>
+            <tr><td class="font-medium">Google Play Billing</td><td>Processing upgrades and entitlement checks.</td><td>Purchase history — processed by Google Play.</td></tr>
+            <tr><td class="font-medium">Google ML Kit (document scanner, text recognition)</td><td>Document edge detection and OCR text extraction.</td><td>None leaving the device; models run locally.</td></tr>
+            <tr><td class="font-medium">Ktor embedded server and WebSocket support</td><td>Optional local "Send to PC" page.</td><td>None leaving the device; listens on your local network only.</td></tr>
+            <tr><td class="font-medium">ZXing</td><td>Reading QR codes and barcodes.</td><td>None; runs locally.</td></tr>
+            <tr><td class="font-medium">Apache PDFBox for Android</td><td>Creating and password-protecting PDF files.</td><td>None; runs locally.</td></tr>
+            <tr><td class="font-medium">SLF4J for Android</td><td>Local logging to the device's own log output.</td><td>None leaving the device.</td></tr>
+            <tr><td class="font-medium">Coil</td><td>Rendering images in the interface.</td><td>None; displays local images only.</td></tr>
+            <tr><td class="font-medium">AndroidX, CameraX, Jetpack Compose, Room, DataStore, Biometric</td><td>Operating-system and interface libraries.</td><td>None leaving the device.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>There are no other third-party SDKs in the application.</strong> There is no analytics SDK, no crash-reporting service, no marketing or attribution provider, no social or messaging integration, and no cloud storage integration.</p>
+
+      <h3 class="font-semibold text-slate-900">6.2 Data types, who collects them and why</h3>
+      <p>This table mirrors the Data Safety declaration for the application.</p>
+      <div class="overflow-x-auto rounded-xl border border-slate-200">
+        <table class="data w-full min-w-[36rem]">
+          <thead><tr><th>Data type</th><th>Collected</th><th>Shared</th><th>Collected by</th><th>Purpose</th></tr></thead>
+          <tbody>
+            <tr><td class="font-medium">Device or other identifiers (advertising identifier)</td><td>Yes</td><td>Yes</td><td>Google Mobile Ads SDK (AdMob)</td><td>Advertising, analytics, fraud prevention</td></tr>
+            <tr><td class="font-medium">App interactions (advertisement views and clicks)</td><td>Yes</td><td>Yes</td><td>Google Mobile Ads SDK (AdMob)</td><td>Advertising, analytics</td></tr>
+            <tr><td class="font-medium">Crash logs and diagnostics</td><td>Yes</td><td>No</td><td>Google Play services and the Google Mobile Ads SDK</td><td>Analytics, application functionality</td></tr>
+            <tr><td class="font-medium">Purchase history</td><td>Yes</td><td>No</td><td>Google Play Billing</td><td>Providing the features you bought and keeping your entitlements correct</td></tr>
+            <tr><td class="font-medium">Approximate location (network-based)</td><td>Yes</td><td>Yes</td><td>Google Mobile Ads SDK (AdMob)</td><td>Advertising; retained only briefly</td></tr>
+            <tr><td class="font-medium">Photos and videos, camera images</td><td>No</td><td>No</td><td>—</td><td>Captured and processed on your device only; never uploaded by the application</td></tr>
+            <tr><td class="font-medium">Files and documents (scans, PDFs, exported archives, OCR text)</td><td>No</td><td>No</td><td>—</td><td>Stored on the device only</td></tr>
+            <tr><td class="font-medium">Personal information (name, e-mail address, account details)</td><td>No</td><td>No</td><td>—</td><td>No account exists, so none is requested</td></tr>
+            <tr><td class="font-medium">Contacts, telephone details, precise location, list of installed applications</td><td>No</td><td>No</td><td>—</td><td>Not accessed by the application</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The application has no built-in messaging feature addressed to the developer, so it does not collect or transmit any message you write, and it does not collect device logs for its own purposes. The only data leaving the device is the SDK traffic listed above, the optional local network transfer you start yourself, and any file you deliberately hand to another application through the Android share sheet.</p>
+    </div>
+  </section>
+
+  <!-- 7 -->
+  <section class="card rounded-2xl bg-white border border-slate-200 shadow-sm p-6">
+    <h2 class="text-xl font-bold text-slate-900">7. Data security, retention and deletion</h2>
+    <div class="mt-3 text-sm leading-relaxed text-slate-700 space-y-3">
+      <ul class="list-disc pl-5 space-y-1">
+        <li>Communication with Google's advertising and billing services is encrypted in transit using TLS.</li>
+        <li>Sensitive folders can be locked behind your device's fingerprint, face or PIN check through Android's biometric prompt.</li>
+        <li>PDF files can be protected with a password before you share them; that protection is applied on the device.</li>
+        <li>Because there is no account and no server, the application has no central record for you to delete. Removing a document, folder or signature inside the application removes it from the device immediately, and uninstalling ScanDoc XL removes the application's local data. Items in the Recycle Bin are purged automatically after 30 days.</li>
+        <li>Data processed by Google's advertising and billing services is retained by Google according to Google's own privacy policy.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 8 -->
+  <section class="card rounded-2xl bg-white border border-slate-200 shadow-sm p-6">
+    <h2 class="text-xl font-bold text-slate-900">8. Contact</h2>
+    <div class="mt-3 text-sm leading-relaxed text-slate-700 space-y-3">
+      <p>Questions about this privacy policy or about the handling of your information can be sent to:</p>
+      <p class="rounded-xl bg-slate-50 border border-slate-200 px-4 py-3">
+        <strong>Viral Grab App (Empire Pixels Pro)</strong><br>
+        Developer of ScanDoc XL<br>
+        E-mail: <a class="text-blue-600 underline" href="mailto:viralgrabtop@gmail.com">viralgrabtop@gmail.com</a>
+      </p>
+      <p>Application: ScanDoc XL: PDF &amp; Doc Scanner (com.empirepixelspro.scandoc.xl).</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="max-w-3xl mx-auto px-5 pb-10 text-center text-xs text-slate-500">
+  © 2026 Viral Grab App (Empire Pixels Pro). This policy applies to the ScanDoc XL application on Google Play.
+</footer>
+
+</body>
+</html>
